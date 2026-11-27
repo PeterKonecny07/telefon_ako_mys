@@ -1,0 +1,6 @@
+<resources>
+    <!-- Change parent from Theme.AppCompat... to Theme.MaterialComponents... -->
+    <style name="Theme.AirMouse" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Customize your theme colors here -->
+    </style>
+</resources>
